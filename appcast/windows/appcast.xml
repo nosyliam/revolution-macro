@@ -386,5 +386,21 @@
 </ul>
 ]]></description>
     </item>
+    <item>
+      <title>Version 0.9d-hotfix3</title>
+      <sparkle:version>0.9d-release-hotfix3</sparkle:version>
+      <sparkle:shortVersionString>0.9d-hotfix3</sparkle:shortVersionString>
+      <pubDate>Sun, 06 Dec 2026 22:00:24 GMT</pubDate>
+      <enclosure url="https://cdn.revolutionmacro.com/releases/windows/0.9d-hotfix3/RevolutionUpdater-0.9d-hotfix3.exe?sha=143dbe0fc7a8" length="50491392" type="application/octet-stream" sparkle:edSignature="cYDddyw0aV7+9DOjbRupHDO8Q1/15c+HCuLCpajTavjLKU5sj7sgSVfwVkBzzELU0UJj6TmjWfW5MXPeShyfAw=="/>
+      <description><![CDATA[<ul>
+<li>Added Groups, a window for finding and hosting runs with other players (Windows only for now)</li>
+<li>Added a timers dashboard for planters, nectar, bug runs, quests, dispensers and session honey</li>
+<li>Major improvements to the planter algorithm, and many planter and inventory fixes</li>
+<li>You can now pick quests to skip on each quest giver, plus fixes for quests, joining, Vic Hop, converting and paths</li>
+<li>Updates should install more reliably now</li>
+<li>Various crash fixes and stability improvements</li>
+</ul>
+]]></description>
+    </item>
   </channel>
 </rss>
