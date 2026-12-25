@@ -204,5 +204,19 @@ some NVIDIA graphics cards</li>
 </ul>
 ]]></description>
     </item>
+    <item>
+      <title>Version 0.9d-hotfix5</title>
+      <sparkle:version>90405</sparkle:version>
+      <sparkle:shortVersionString>0.9d-hotfix5</sparkle:shortVersionString>
+      <sparkle:criticalUpdate/>
+      <pubDate>Fri, 25 Dec 2026 17:11:21 GMT</pubDate>
+      <enclosure url="https://cdn.revolutionmacro.com/releases/darwin/0.9d-hotfix5/RevolutionMacro.dmg?sha=0a430aa67299" length="79783707" type="application/octet-stream" sparkle:edSignature="F1VTBjSP6aB4Yl7opjICoVLF4KkfPaC6M+e5/t573ft2Yex6REJyStBQb0lAVpJioXiBiTkQgaBrAgIRPDeRDg=="/>
+      <description><![CDATA[<ul>
+<li>Fixed the macro not placing planters or using items with the game's new inventory menu</li>
+<li>Fixed the macro trying Beesmas machines that aren't ready over and over, and marking some as collected when they weren't</li>
+<li>Other bugfixes and stability improvements</li>
+</ul>
+]]></description>
+    </item>
   </channel>
 </rss>

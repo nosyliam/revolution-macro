@@ -418,5 +418,19 @@
 </ul>
 ]]></description>
     </item>
+    <item>
+      <title>Version 0.9d-hotfix5</title>
+      <sparkle:version>0.9d-release-hotfix5</sparkle:version>
+      <sparkle:shortVersionString>0.9d-hotfix5</sparkle:shortVersionString>
+      <sparkle:criticalUpdate/>
+      <pubDate>Fri, 25 Dec 2026 17:11:21 GMT</pubDate>
+      <enclosure url="https://cdn.revolutionmacro.com/releases/windows/0.9d-hotfix5/RevolutionUpdater-0.9d-hotfix5.exe?sha=904f61b1374c" length="50883824" type="application/octet-stream" sparkle:edSignature="OR26hE25ienGi8NHJ/5FhB0Rpv4wgaJVjvf20Zfj26wvKaB4WJhN6b+oPIv3/M3zNz7Vtpvm31Q9PjzsxR1wAQ=="/>
+      <description><![CDATA[<ul>
+<li>Fixed the macro not placing planters or using items with the game's new inventory menu</li>
+<li>Fixed the macro trying Beesmas machines that aren't ready over and over, and marking some as collected when they weren't</li>
+<li>Other bugfixes and stability improvements</li>
+</ul>
+]]></description>
+    </item>
   </channel>
 </rss>
