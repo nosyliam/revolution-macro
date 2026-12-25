@@ -92,7 +92,7 @@
     "tools/ai-studio/windows/ai-studio.exe": "393756B233D70A47639592604289AA6A89A908F200E99E079D654BE26B62550D"
   },
   "versions": {
-    "beesmas": "0",
+    "beesmas": "1",
     "prerelease/patterns": "103/9",
     "tools/ai-studio": "0.3.6",
     "v2/patterns": "4/1",
