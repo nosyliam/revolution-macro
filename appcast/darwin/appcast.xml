@@ -188,5 +188,21 @@ some NVIDIA graphics cards</li>
 </ul>
 ]]></description>
     </item>
+    <item>
+      <title>Version 0.9d-hotfix4</title>
+      <sparkle:version>90404</sparkle:version>
+      <sparkle:shortVersionString>0.9d-hotfix4</sparkle:shortVersionString>
+      <pubDate>Fri, 25 Dec 2026 01:17:20 GMT</pubDate>
+      <enclosure url="https://cdn.revolutionmacro.com/releases/darwin/0.9d-hotfix4/RevolutionMacro.dmg?sha=cf2f3d29d58d" length="79717752" type="application/octet-stream" sparkle:edSignature="8e9bVeTg+cclfx6SU0DRu+2E7DtHOrfiNaH/DNMeqp/1+ZXJP169M7I3EbCyFpibAk4YSc7giv+NMUI5vKpqCw=="/>
+      <description><![CDATA[<ul>
+<li>Added support for the game's new Quest, Badge and inventory menus, including Grid View</li>
+<li>Smarter planter harvesting, and fixed planters being forgotten or holding up the others when one was missing</li>
+<li>Fixed Vic Hop missing Vicious Bees, especially in large Roblox windows</li>
+<li>Reworked the main window's interface</li>
+<li>Fixed quest, server hopping, AI Gather, RBC Gather and character reset issues</li>
+<li>Other bugfixes and stability improvements</li>
+</ul>
+]]></description>
+    </item>
   </channel>
 </rss>

@@ -402,5 +402,21 @@
 </ul>
 ]]></description>
     </item>
+    <item>
+      <title>Version 0.9d-hotfix4</title>
+      <sparkle:version>0.9d-release-hotfix4</sparkle:version>
+      <sparkle:shortVersionString>0.9d-hotfix4</sparkle:shortVersionString>
+      <pubDate>Fri, 25 Dec 2026 01:17:20 GMT</pubDate>
+      <enclosure url="https://cdn.revolutionmacro.com/releases/windows/0.9d-hotfix4/RevolutionUpdater-0.9d-hotfix4.exe?sha=cb1cf2e53be5" length="51059200" type="application/octet-stream" sparkle:edSignature="rYjyGsYRQ7cwkqMciJ/BiC0GhtFgTN+dVAKHMORHUcv5IIJnBA4OQLIWh0BViUyTFziDYVYapTuZPyEcn0bLDQ=="/>
+      <description><![CDATA[<ul>
+<li>Added support for the game's new Quest, Badge and inventory menus, including Grid View</li>
+<li>Smarter planter harvesting, and fixed planters being forgotten or holding up the others when one was missing</li>
+<li>Fixed Vic Hop missing Vicious Bees, especially in large Roblox windows</li>
+<li>Reworked the main window's interface</li>
+<li>Fixed quest, server hopping, AI Gather, RBC Gather and character reset issues</li>
+<li>Other bugfixes and stability improvements</li>
+</ul>
+]]></description>
+    </item>
   </channel>
 </rss>
